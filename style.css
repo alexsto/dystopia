@@ -19,4 +19,17 @@ p, li { color: var(--text); }
 .hero img.logo { width: min(100%, 640px); }
 .shots img { width: 100%; border-radius: 12px; border: 1px solid rgba(90, 242, 217, .25); margin: 12px 0; }
 a { color: var(--neon); }
+.guide { display: flex; gap: 22px; align-items: flex-start; }
+.guide img { width: 150px; border-radius: 6px; border: 1px solid rgba(90, 242, 217, .3); box-shadow: 0 6px 24px rgba(0, 0, 0, .5); }
+.guide p { margin-top: 0; }
+.downloads { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0 6px; }
+a.button { display: inline-block; padding: 9px 18px; border-radius: 8px; background: var(--neon); color: var(--ink); font-weight: 700;
+           text-decoration: none; letter-spacing: .04em; }
+a.button.secondary { background: transparent; color: var(--neon); border: 1px solid rgba(90, 242, 217, .6); }
+a.button:hover { filter: brightness(1.1); }
+.small { font-size: 13px; }
+ol.chapters { columns: 2; column-gap: 32px; margin: 18px 0 0; padding-left: 22px; font-size: 14px; }
+ol.chapters li { color: var(--muted); }
+@media (max-width: 600px) { .guide { flex-direction: column; } ol.chapters { columns: 1; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px 14px; } nav a { margin-left: 0; font-size: 13px; } }
 footer { padding: 40px 24px 48px; color: var(--muted); font-size: 13px; text-align: center; }
